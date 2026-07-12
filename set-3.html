@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CCNA Practice Set 3</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="exam-page">
+    <header class="exam-toolbar">
+      <div>
+        <h1>CCNA 101-150 Full Format</h1>
+        <p>ชุดที่ 3: ข้อ 101-150</p>
+      </div>
+      <div class="stats" aria-live="polite">
+        <span><strong id="answeredCount">0</strong> answered</span>
+        <span><strong id="correctCount">0</strong> correct</span>
+        <span><strong id="scorePercent">0%</strong></span>
+      </div>
+      <a class="small-button link-button" href="index.html">ชุดทั้งหมด</a>
+      <button id="resetBtn" class="small-button" type="button">Reset</button>
+    </header>
+
+    <nav id="questionGrid" class="question-grid" aria-label="รายการข้อสอบ"></nav>
+
+    <section class="item-frame" aria-live="polite">
+      <div class="item-header">
+        <label class="mark-box">
+          <input id="markQuestion" type="checkbox">
+          <span>Mark</span>
+        </label>
+        <span id="questionNumber">Item 1 of 50 (Choice, Q101)</span>
+        <span id="questionStatus" class="answer-status" hidden></span>
+        <button id="toggleAnswerBtn" class="small-button answer-toggle" type="button" disabled>Show Answer</button>
+      </div>
+
+      <section id="finalResult" class="final-result final-page" hidden></section>
+
+      <div id="questionContent" class="item-content">
+        <div class="main-column">
+          <figure id="exhibitFigure" class="exhibit-frame" hidden>
+            <img id="exhibitImage" src="" alt="">
+          </figure>
+
+          <article class="question-body">
+            <p id="questionEnglish" class="question-text"></p>
+          </article>
+
+          <form id="answerForm" class="choices"></form>
+
+          <div class="actions">
+            <button id="prevBtn" class="small-button" type="button">Previous</button>
+            <button id="submitBtn" class="small-button primary" type="submit" form="answerForm">Submit</button>
+            <button id="nextBtn" class="small-button" type="button">Next</button>
+          </div>
+        </div>
+
+        <aside class="study-notes">
+          <section class="note-card translation-card">
+            <h2>แปล</h2>
+            <p id="questionThai" class="translation"></p>
+          </section>
+
+          <section id="feedback" class="answer-box" hidden></section>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <script src="app-set-3.js?v=20260628-set3-fixes"></script>
+</body>
+</html>

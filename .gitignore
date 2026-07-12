@@ -1,0 +1,14 @@
+# Keep the GitHub Pages repository limited to the static quiz website.
+*
+
+!/.gitignore
+!/index.html
+!/set-*.html
+!/app*.js
+!/styles.css
+
+!/assets/
+!/assets/exhibits_clean/
+!/assets/exhibits_clean/**
+!/assets/exhibits_clean_set*/
+!/assets/exhibits_clean_set*/**
